@@ -1,0 +1,17 @@
+# 一時ファイル
+*.log
+*.tmp
+
+# PHP関連キャッシュ
+*.cache
+*.bak
+vendor/
+
+# 環境固有ファイル
+.env
+.DS_Store
+
+# Apache, MySQL設定を除外（開発環境のみ）
+/etc/
+/var/lib/mysql/
+/var/log/
